@@ -28,7 +28,7 @@
 </p>
 
 
-## 📜 Verify My Certification & Credentials
+## 📜 Verify My Certification & Credential
 
 | # | Certification | Issuer | Issued | Verify |
 |---|---|---|---|---|
